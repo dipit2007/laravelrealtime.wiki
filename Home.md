@@ -1,4 +1,4 @@
-# Welcome to the laravelrealtime wiki!
+# Welcome to the Laravel Realtime Application 
 
 Please don't forget to change following parameters 
 
